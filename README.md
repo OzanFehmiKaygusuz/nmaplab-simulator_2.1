@@ -1,4 +1,4 @@
-# SiberLab CLI — Ağ Keşfi & Servis Pratik Laboratuvarı (v2.1)
+# SiberLab CLI — Ağ Keşfi & Servis Pratik Laboratuvarı (v2.0)
 
 Saf komut satırı (CLI) tabanlı, çevrimdışı Nmap ve ağ servisleri antrenman ortamı. CTF veya bulmaca içermez; doğrudan tarama, servislere bağlanma, dosya aktarımı, log inceleme ve SQL pratiği yapmak için tasarlanmıştır.
 
